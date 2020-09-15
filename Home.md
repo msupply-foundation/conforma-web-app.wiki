@@ -1,1 +1,5 @@
-Welcome to the application-manager-web-app wiki!
+# Welcome to the Application management front end wiki!
+
+## Contents
+- [Internal Documentation](home)
+- [Setup](internal/setup)
