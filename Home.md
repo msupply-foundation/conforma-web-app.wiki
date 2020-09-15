@@ -2,5 +2,5 @@
 
 ## Contents
 
-- [Internal Documentation](Home)
-- [Setup](Home)
+- [Internal Documentation](Home-Internal)
+- [Setup](Setup)
