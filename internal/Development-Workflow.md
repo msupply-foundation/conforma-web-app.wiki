@@ -8,7 +8,7 @@ Inside the `/src` folder all files used for the Front-end are distribuited in th
 - `components`
 - `containers`
 - `contexts`
-- `elememtPlugins`
+- `elementPlugins`
 - `utils`
   - `generated`
   - `graphql`
@@ -19,11 +19,11 @@ Inside the `/src` folder all files used for the Front-end are distribuited in th
 
 `Presentation components` or functional UI React components.
 
-**Rule 1**: Not logic or should be done at the component level, it simply renders what is received in the `props`.
+**Rule 1**: No logic should be done at the component level, it simply renders what is received in the `props`.
 
-**Rule 2**: Grouping components that are using in a certain area of the app can be usefull. For now we are keeping all application related component in the folder `src/components/Application`.
+**Rule 2**: Grouping components that are using in a certain area of the app can be useful. For now we are keeping all application related component in the folder `src/components/Application`.
 
-**Rule 3**: Each group folder has a `index.ts` file which imports all files in this folder and exports. That's to make it easier for outsider containers/components to import these files by using the `import { nameOfComponent } from './components'`.
+**Rule 3**: Each group folder has an `index.ts` file which imports all files in this folder and exports. That's to make it easier for outsider containers/components to import these files by using the `import { nameOfComponent } from './components'`.
 
 ### containers
 
@@ -43,7 +43,7 @@ Inside the `/src` folder all files used for the Front-end are distribuited in th
 
 **Rule 1**: Avoid using context for anything that can be fetched from the database (using Apollo client) or set in the local state (`useState`) and passed to other components as `props`.
 
-- Apollo client CACHE is doing most part of the local state management, other local states can be shared between components by `props`. But a few times we need to be passing information (that aren't in the database) from one component to another not directly connect.
+- Apollo client CACHE is doing most of the local state management, other local states can be shared between components by `props`. But occasionally we need to pass information (that isn't in the database) from one component to another that are not directly connected.
 - We are studying the idea of using Apollo cache directives (@client) for replacing with the existing contexts states. Or simple local states.
 - **Important**: For a component be able to access something from a context area it will need to be (or some parent component needs to be) wrapped by the context provider! Check out how it's done in the `SiteLayout.tsx` file.
 
@@ -54,6 +54,7 @@ aka `Question plugins` - This is used for all related code for the Question plug
 - Each folder inside will defined each Question-type for the App. Inside each question-type folder there are 2 files:
   - `ApplicationView` => Define how this question is rendered during an application in progress/edited.
   - `TemplateView` => Defines how this question is rendered during the configuration of the template of one application.
+  - `SummaryView` => Defines how the question and response given should show on the summary page (for Applicant or Reviewer).
 
 ### utils
 
@@ -72,9 +73,9 @@ Folder storing all GraphQL queries, mutation and fragments (so everthing is in o
 
 **Important**: Always check that the type for the files included in this folder are using `.ts` - or generation will fail!
 
-**Rule 1**: All GraphQl calls are grouped in here to keep all-in-one-place and to be used on the the type generation.
+**Rule 1**: All GraphQL calls are grouped in here to keep them all in one place and to be used for type generation.
 
-**Rule 2**: After adding, creating run the `yarn generate` script.
+**Rule 2**: After adding or editing queries, run the `yarn generate` script.
 
 After the generation runs a new **custom hook** with all required types is defined in the `generated/graphql.ts` file named as the pattern.
 
@@ -88,7 +89,7 @@ Example: a new query called `getApplications.query.ts` will get a new hook (for 
 
 ##### fragments
 
-_What is a fragment?_ A partial query or mutation that can be used as part of other queries or (Mainly) for getting or setting some data to the cache. We do have to update the cache after a mutation to keep it up-to-date.
+_What is a fragment?_ A partial query or mutation that can be used as part of other queries or (mainly) for getting or setting some data to the cache. We do have to update the cache after a mutation to keep it up-to-date.
 
 ##### queries
 
@@ -96,7 +97,7 @@ _What is a query?_ Something to be fetched from the GraphQL server. Can have som
 
 ##### mutation
 
-_What is a mutation?_ Something to be posted to the GraphQL server. Habe some defined input and also something that is returned.
+_What is a mutation?_ Something to be posted to the GraphQL server. Has some defined input and also something that is returned.
 
 #### helpers
 
@@ -109,11 +110,11 @@ Our **custom hooks** - exaplained in more detail in the Development sections bel
 ### Files on the root src folder
 
 - `cache.tsx` - Start the Apollo Cache.
-  Also define some local state to be used within the cache on the root level or as part of any table (@client). Read more [here](https://www.apollographql.com/docs/react/local-state/managing-state-with-field-policies/#storing-local-state-in-the-cache).
+  Also can define some local state to be used within the cache on the root level or as part of any table (@client). Read more [here](https://www.apollographql.com/docs/react/local-state/managing-state-with-field-policies/#storing-local-state-in-the-cache).
 
 - `config.json` - Some global varibles to be used during the configuration of the App. i.e: GraphQL server host.
 
-- `index.tsx` - App start - Just connects the Apollo Cache (from `cache.tsx`), add semantic-ui for UI and call the main component: `App.tsx`.
+`index.tsx` - App start - Just connects the Apollo Cache (from `cache.tsx`), adds semantic-ui for UI and calls the main component: `App.tsx`.
 
 ---
 
@@ -121,23 +122,23 @@ Our **custom hooks** - exaplained in more detail in the Development sections bel
 
 ### Remote states
 
-The local data kept in the app by Apollo client CACHE is considered remote state since is a small mirror of the GraphQL server. The cached data is reused for up-coming queries (if we don't enforce a `refetch` from the server), just returning the local **remote state** for the queried data - when it is available. Or get from the server if not available in cache.
+The local data kept in the app by Apollo client CACHE is considered remote state since it is a small mirror of the GraphQL server. The cached data is reused for up-coming queries (if we don't enforce a `refetch` from the server), returning the local **remote state** for the queried data - when it is available. Or it fetches from the server if not available in cache.
 
-**Important**: No need to do anything different to query from the cache instead of the server. Just a simple query will do it. Mutations on the other hand require some addition - after sending data to the server we have to update the cache.
+**Important**: No need to do anything different to query from the cache instead of the server. Just a simple query will do it. Mutations on the other hand require some addition - on creating new records, or deleting records or mutating more then one record a time: https://www.apollographql.com/docs/react/data/mutations/#making-all-other-cache-updates
 
 _How Apollo keeps the cache synced with the server?_
 
-Apollo client provides this cache management module, which will store all the data query or mutation results after it is fetched from the server. It requires you add the `id` of each entity - and the related entities included in the fetched data - or another identifier that you have specified before to the cache management instance if not using the `id`. The caches stores one instance of each entity queried (refreshing would clear the cache). And for each relationship it keeps a reference to its entity. In the end the remote states has one instance of each entity already fetched from the server.
+Apollo client provides this cache management module, which will store all the data query or mutation results after it is fetched from the server. It requires you add the `id` of each entity - and the related entities included in the fetched data - or another identifier that you have specified before to the cache management instance if not using the `id`. The cache stores one instance of each entity queried (refreshing the App would clear out the cache!). And for each relationship it keeps a reference to its entity. In the end the remote states has one instance of each entity already fetched from the server.
 
 _Why do we update the cache after mutations?_
 
-When we create a new entity that has a relationshio with some existing in cache we need to also update the cache with the added entity! This is to avoid having to create a `refetch` to get this back from the server and keep the local cache up-to-date. The same way, after editing an entity which is already in cache we need to remember to update this entity in the cache.
+When we create a new entity that has a relationship with some existing data in cache we need to also update the cache with the added entity! This is to avoid having to create a `refetch` to get this back from the server and keep the local cache up-to-date. In the same way, after editing an entity which is already in cache we need to remember to update this entity in the cache.
 
 ##### Example of remote data
 
 - Current Application
-- Application Sections (related enetities - Application)
-  - Template Sections (related enetities - Application Section)
+- Application Sections (related entities - Application)
+  - Template Sections (related entities - Application Section)
 - Application Responses (related entities - Application)
   - Template element (related entities - Application Response)
 
@@ -160,22 +161,30 @@ How to use:
 
 1. `ApplicationPage` calls initial query to load the whole application, section and responses.
 2. `ApplicationPage` calls a custom hook to create the list of questions and responses based on query.
-3. Custom hook returns the result object Q&R with all the question elements with reduced fields (after running the `evaluateExpression` on each question) and the responses by the user.
+3. Custom hook returns two result objects:
+   a. The array of objects with all elements and its evaluated fields (after running the `evaluateExpression` on each question)
 
-The object returned has for each Q&R (Question and Response):
+   - Element code (key)
+   - Category: Information | Question
+   - isRequired: boolean
+   - isVisible: boolean
+   - isValid: boolean
+   - isEditable: boolean
+   - validationMessage: string
+   - ResponseId: number
+   - ResponseJSON: JSON
+   - ResponseValue: string
 
-- Question code (key)
-- Type: Information | Question - if information none of the next fields are filled!
-- isRequired: boolean
-- isVisible: boolean
-- isValid: boolean
-- ResponseId: number
-- ResponseJSON: JSON
-- ResponseValue: string
+   b. A map Q&R with ONLY the **question** elements and the current value of responses given by the user.
 
-4. The Q&R object is passed to `ElementsBox` and each related question and response to the `ApplicationViewWrapper`.
-5. The `ApplicationViewWrapper` receives the mutation (from `ElementsBox`) to update the response `onFieldChage`. It should only update to the server and CACHE when the response is valid.
-6. The `ApplicationPage` will update the Q&R object when the query for elements and responses gets triggerdby the new mutation of one of the elements response on the current application.
+   - Question code (key)
+   - Response value: string | null
+
+4. The two object evaluated elements and the Q&R are passed to `ElementsBox`.
+5. The `ElementsBox` passes each related element to the `ApplicationViewWrapper`. Question elements would also receive the Q&R object (the map of all responses in the application) and the mutation to update the response `onFieldChage`. It should only update to the server and CACHE if the response is valid.
+6. The `ApplicationPage` will update the elements and Q&R object when the **elements' query and responses** gets triggerd by a new mutation of one of the elements' valid response on the current application.
+
+![states diagram](images/Development_Workflow_states.png)
 
 ##### Example of context state
 
@@ -232,14 +241,14 @@ While starting a **new page** check:
 
 When starting to create a query first check:
 
-- If there is already one similar in `utils/graphql/queries` - you can addapt this one - considering other callers.
-- Very similarly check `utils/graphql/mutations` if you need to send data (mutation) to Graphql instead.
-- If there isn't one already - Create a new file that just return the query (using the Graphql query language).
+- If there is already one similar in `utils/graphql/queries`, you can adapt this one - considering other callers.
+- Similarly, check `utils/graphql/mutations` if you need to send data (mutation) to GraphQL.
+- If there isn't one already, create a new file that just returns the query (using the GraphQL query language).
   - The query will also defined what is returned!
   - Use a GUI tool to see the results for your query/mutation to the GraphQL server: `http://localhost:5000/graphiql` (if the server is running on localhost:5000).
   - Another helper is using the extension described in [here](Apollo-clinet) on sections "VS code extension for typing GraphQL" to have autocomplete on the query you are writing directly on your file.
 
-After you have finished to add the query/mutation:
+After you have finished adding the query/mutation:
 
 - Run the script `yarn generate`.
 
@@ -249,7 +258,7 @@ After you have finished to add the query/mutation:
 
 You just need another **custom hook** created now.
 
-- The reason to create - yet another - hook is that simply calling the new **generated hook** it's still needed to make some transformation with the data, sometimes even run sequential queries/mutations. The way hooks work, it's better to have another hook calling the generated one so the `container` call just you **custom hook** and get's the final result.
+- The reason to create (yet another) hook is that simply calling the new **generated hook** you still need to make additional transformations of the data, sometimes even run sequential queries/mutations. The way hooks work, it's better to have another hook calling the generated one so the `container` calls just your **custom hook** and gets the final result.
 
 - To create the custom hook to be called by the new container:
 
