@@ -6,5 +6,6 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 
 - [Setup](Setup)
 - [Overview of Navigation/URL structure](Overview-of-Navigation-&-URL-structure)
+- [Filters for Applications](Filters-for-Applications)
 - [Development workflow](Development-Workflow)
 - [Back-end Docs](https://github.com/openmsupply/application-manager-server/wiki)
