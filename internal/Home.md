@@ -11,5 +11,5 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 ### Development
 
 - [Workflow](Development-Workflow)
-- [Sections Strucutre](Sections-Structure)
+- [Sections Structure](Sections-Structure)
 - [Back-end Docs](https://github.com/openmsupply/application-manager-server/wiki)
