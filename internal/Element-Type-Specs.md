@@ -178,27 +178,27 @@ _For displaying blocks of text in the application_
 
 ### `style: info`
 
-![style:info](./images/Element-Type-Specs-textInfo-info.png)
+[[images/Element-Type-Specs-textInfo-info.png|style:info]]
 
 ### `style: warning`
 
-![style:warning](./images/Element-Type-Specs-textInfo-warning.png)
+[[images/Element-Type-Specs-textInfo-warning.png|style:warning]]
 
 ### `style: success`
 
-![style:success](./images/Element-Type-Specs-textInfo-success.png)
+[[images/Element-Type-Specs-textInfo-success.png|style:success]]
 
 ### `style: positive`
 
-![style:positive](./images/Element-Type-Specs-textInfo-positive.png)
+[[images/Element-Type-Specs-textInfo-positive.png|style:positive]]
 
 ### `style: error`
 
-![style:error](./images/Element-Type-Specs-textInfo-error.png)
+[[images/Element-Type-Specs-textInfo-error.png|style:error]]
 
 ### `style: negative`
 
-![style:negative](./images/Element-Type-Specs-textInfo-negative.png)
+[[images/Element-Type-Specs-textInfo-negative.png|style:negative]]
 
 ---
 
