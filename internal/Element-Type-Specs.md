@@ -166,7 +166,7 @@ _For displaying blocks of text in the application_
 
 #### Style options
 
-[[/images/Element-Type-Specs-textInfo-info.png|ALT TEXT]]
+[[images/Element-Type-Specs-textInfo-info.png|ALT TEXT]]
 
 #### `style: none` (default)
 
