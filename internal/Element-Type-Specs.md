@@ -172,11 +172,11 @@ _For displaying blocks of text in the application_
 
 ### `style: basic`
 
-![style:basic](images/Element-Type-Specs-textInfo-basic.png)
+![style:basic](alt-img/Element-Type-Specs-textInfo-basic.png)
 
 ### `style: info`
 
-![style:info](images/Element-Type-Specs-textInfo-info.png)
+![style:info](alt-img/Element-Type-Specs-textInfo-info.png)
 
 ### `style: warning`
 
@@ -192,7 +192,7 @@ _For displaying blocks of text in the application_
 
 ### `style: error`
 
-![style:error](images/Element-Type-Specs-textInfo-error.png)
+![style:error](alt-img/Element-Type-Specs-textInfo-error.png)
 
 ### `style: negative`
 
