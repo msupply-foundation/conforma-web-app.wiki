@@ -451,8 +451,8 @@ Apollo cient setup
 
 ## Back
 
-- [Home](Home.md)
-- [Webpack](Webpack.md)
+- [Home](Home)
+- [Webpack](Webpack)
 
 ### Next
 

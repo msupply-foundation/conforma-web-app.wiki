@@ -903,10 +903,10 @@ Webpack setp
 
 ### Back
 
-- [Home](Home.md)
+- [Home](Home)
 
 ## Next
 
-- [Apollo client](apollo-client.md)
+- [Apollo client](apollo-client)
 - [Auth & App Router]
 - [Themes]
