@@ -42,7 +42,7 @@ The `user-role` is used to determine how the columns and rows should be displaye
 
 ## Example: [UI Design] Applicant - applications list
 
-![Applicant-List](images/Filters-for-Applications-Applicant-List.png)
+[[images/Filters-for-Applications-Applicant-List.png|Applicant-List]]
 
 ---
 

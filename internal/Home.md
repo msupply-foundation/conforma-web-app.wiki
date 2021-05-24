@@ -1,19 +1,19 @@
 # Internal Documentation for Front-end
 
-Please see [ReadMe](__README) for information about maintaining this documentation.
+Please see [ReadMe](../__README.md) for information about maintaining this documentation.
 
 ## Contents
 
-- [Setup](Setup)
-- [Overview of Navigation/URL structure](Overview-of-Navigation-&-URL-structure)
-- [Filters for Applications](Filters-for-Applications)
-- [Application and Review Flow](Application-and-Review-Flow)
-- [Level 1 Review and LOQ](Level-1-Review-And-LOQ)
-- [Assignment Process](Assignment-Process)
-- [Actions on Applications](Actions-on-Applications)
+- [Setup](setup/Setup.md)
+- [Overview of Navigation/URL structure](Overview-of-Navigation-&-URL-structure.md)
+- [Filters for Applications](Filters-for-Applications.md)
+- [Application and Review Flow](Application-and-Review-Flow.md)
+- [Level 1 Review and LOQ](Level-1-Review-And-LOQ.md)
+- [Assignment Process](Assignment-Process.md)
+- [Actions on Applications](Actions-on-Applications.md)
 
 ### Development
 
-- [Workflow](Development-Workflow)
-- [Sections Structure](Sections-Structure)
+- [Workflow](Development-Workflow.md)
+- [Sections Structure](Sections-Structure.md)
 - [Back-end Docs](https://github.com/openmsupply/application-manager-server/wiki)
