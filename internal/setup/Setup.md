@@ -2,5 +2,5 @@
 
 ## Contents
 
-- [Webpack](Webpack.md)
-- [Apollo client](Apollo-Client.md)
+- [Webpack](Webpack)
+- [Apollo client](Apollo-Client)

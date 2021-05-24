@@ -879,7 +879,7 @@ Since Semantic-ui-less doesn't run well in node v10.15.0 there is a resctriction
    `yarn install`
 
 - Check out the error displayed:
-  ![error-node-version](images/Webpack-error-node-version.png)
+  [[images/Webpack-error-node-version.png|error-node-version]]
 
 **Note**: You need to be using a node version > v13.8.0 to build this project.
 
@@ -903,10 +903,10 @@ Webpack setp
 
 ### Back
 
-- [Home](Home.md)
+- [Home](Home)
 
 ## Next
 
-- [Apollo client](apollo-client.md)
+- [Apollo client](apollo-client)
 - [Auth & App Router]
 - [Themes]

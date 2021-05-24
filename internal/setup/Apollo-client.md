@@ -416,7 +416,7 @@ export default hot(module)(App)
 ## VS code extension for typing GraphQL
 
 - Install extension on VS code:
-  ![Apollo-client](../images/Apollo-client-extension.png)
+  [[../images/Apollo-client-extension.png|Apollo-client]]
 
 - Create one apollo config file on the root to point to your server:
 
@@ -451,8 +451,8 @@ Apollo cient setup
 
 ## Back
 
-- [Home](Home.md)
-- [Webpack](Webpack.md)
+- [Home](Home)
+- [Webpack](Webpack)
 
 ### Next
 
