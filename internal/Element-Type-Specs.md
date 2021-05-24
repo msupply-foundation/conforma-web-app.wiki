@@ -176,6 +176,8 @@ _For displaying blocks of text in the application_
 
 ### `style: info`
 
+[[/images/Element-Type-Specs-textInfo-info.png|ALT TEXT]]
+
 ![style:info](images/Element-Type-Specs-textInfo-info.png)
 
 ### `style: warning`
