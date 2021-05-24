@@ -1,9 +1,9 @@
-### [Internal Docs](internal/Home.md)
+### [Internal Docs](Home)
 
-- [Navigation & URL overview](internal/Overview-of-Navigation-&-URL-structure.md)
+- [Navigation & URL overview](Overview-of-Navigation-&-URL-structure)
 - [Back-end docs](https://github.com/openmsupply/application-manager-server/wiki)
 
-### [Setup](internal/setup/Setup.md)
+### [Setup](Setup)
 
-- [Apollo Client](internal/setup/Apollo-client.md)
-- [Webpack](internal/setup/Webpack.md)
+- [Apollo Client](Apollo-client)
+- [Webpack](Webpack)
