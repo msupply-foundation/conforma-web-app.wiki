@@ -180,7 +180,7 @@ _For displaying blocks of text in the application_
 
 ### `style: warning`
 
-![style:warning](images/Element-Type-Specs-textInfo-warning.png)
+![style:warning](images/other-folder/Element-Type-Specs-textInfo-warning.png)
 
 ### `style: success`
 
