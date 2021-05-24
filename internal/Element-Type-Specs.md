@@ -170,11 +170,11 @@ _For displaying blocks of text in the application_
 
 #### `style: none` (default)
 
-![style:none](images/Element-Type-Specs-textInfo-none.png)
+[[images/Element-Type-Specs-textInfo-none.png|!style:none(./]]
 
 ### `style: basic`
 
-![style:basic](images/Element-Type-Specs-textInfo-basic.png)
+[[images/Element-Type-Specs-textInfo-basic.png|style:basic]]]
 
 ### `style: info`
 
