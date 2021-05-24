@@ -6,7 +6,7 @@ The logic of assigning a review spans between both web app and server — front 
 
 Seems like a good starting (anchor) point for describing this functionality, let's have look:
 
-[[images/Review-Assignment.png|Review Assignment]]
+![Review Assignment](images/Review-Assignment.png)
 
 First of all, some bulletpoint (and rules) to help clarify the diagram
 
@@ -91,7 +91,7 @@ A GraphQL mutation is created on the front-end when the user selects a reviewer 
 
 This diagram is somewhat complex — it describes some functionality that is not implemented (re-assignment), but it can be helpful when visualising full assignment flow (and for analysing different scenarios of assignment)
 
-[[images/Assignment-Flow-Detailed.png|Assignment Flow]]
+![Assignment Flow](images/Assignment-Flow-Detailed.png)
 
 ## Re-Assignment
 
@@ -101,4 +101,4 @@ todo
 
 Best described in a diagram (this diagram is abstracted to only show bits related to assignments)
 
-[[images/Assignment-UI-Flow.png|Assignment UI Flow]]
+![Assignment UI Flow](images/Assignment-UI-Flow.png)

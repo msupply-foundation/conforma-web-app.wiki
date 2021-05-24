@@ -4,12 +4,12 @@ TODO add written description
 
 ## Overall Diagram
 
-[[images/Application-and-Review-Workflow.png|Application and Review Workflow.png]]
+![Application and Review Workflow.png](images/Application-and-Review-Workflow.png)
 
 ## Review Decision Diagram
 
-[[images/Review-Decision-Workflow.png|Review Decision Workflow]]
+![Review Decision Workflow](images/Review-Decision-Workflow.png)
 
 ## Revalidation Diagram
 
-[[images/Revalidation-Workflow.png|Revalidation Workflow]]
+![Revalidation Workflow](images/Revalidation-Workflow.png)

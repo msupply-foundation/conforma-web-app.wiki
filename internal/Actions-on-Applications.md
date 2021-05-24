@@ -8,7 +8,7 @@ So basically we will define actions related to user roles of: **Applicant**, **A
 
 Let's have a look on the action definitions for any user-roles:
 
-[[images/Actions-on-Applications-Flow.png|Actions on Applications Flow]]
+![Actions on Applications Flow](images/Actions-on-Applications-Flow.png)
 
 ## Applicant's actions
 
