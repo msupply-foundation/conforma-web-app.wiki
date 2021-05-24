@@ -176,11 +176,11 @@ _For displaying blocks of text in the application_
 
 ### `style: info`
 
-![style:info](/images/Element-Type-Specs-textInfo-info.png)
+![style:info](internal/images/Element-Type-Specs-textInfo-info.png)
 
 ### `style: warning`
 
-![style:warning](/images/Element-Type-Specs-textInfo-warning.png)
+![style:warning](internal/images/Element-Type-Specs-textInfo-warning.png)
 
 ### `style: success`
 
