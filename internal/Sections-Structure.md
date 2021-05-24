@@ -12,12 +12,12 @@ A few hooks are used to build and update the sections structure. This structure 
 
 ## Flow diagrams
 
-![legend](images/Sections-Structure-legend.png)
+[[images/Sections-Structure-legend.png|legend]]
 
 ### Application
 
-![ApplicationFlow](images/Sections-Structure-Application-Flow.png)
+[[images/Sections-Structure-Application-Flow.png|ApplicationFlow]]
 
 ### Review
 
-![ReviewFlow](images/Sections-Structure-Review-Flow.png)
+[[images/Sections-Structure-Review-Flow.png|ReviewFlow]]

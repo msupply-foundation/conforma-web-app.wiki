@@ -37,7 +37,7 @@ The 'state' of application and review (actions, progress, etc..) is calculated a
 
 The aim of this diagram is to give some context (an anchor point), it's an abstracted schema diagram, not all of the tables involved in Review and LOQ process are shown
 
-![Review and LOQ Schema](images/Review-And-LOQ-Schema.png)
+[[images/Review-And-LOQ-Schema.png|Review and LOQ Schema]]
 
 This schema structure allows new responses to be created (previous responses to be duplicated) whenever a review or application are opened (restarted) for editing, and this creates a system which maintains historic data integrity.
 
@@ -51,7 +51,7 @@ When reviewer start/re-starts a review, new `review_response` entities are creat
 
 It's possible that latest application response is not visible (it could become invisible due to changes in application), these are ignored.
 
-We only create `review_response` for elements that are assigned to reviewer via `review_question_assignment` (see [Assignment Process](Assignment-Process) for more details)
+We only create `review_response` for elements that are assigned to reviewer via `review_question_assignment` (see [Assignment Process](Assignment-Process)) for more details)
 
 **Back End**
 
@@ -83,7 +83,7 @@ Is created for each iteration of a review, can be of `status`:
 
 Front end determines user actions based on review and application status. And theses statuses are changed by back end via actions, here is an abstracted diagram:
 
-![Review-And-LOQ-Actions](images/Review-And-LOQ-Actions.png)
+[[images/Review-And-LOQ-Actions.png|Review-And-LOQ-Actions]]
 
 Actions for review are computed by section via `useGetReviewStructureForSections` -> `generateReviewStructure` -> `generateReviewSectionActions`
 
@@ -107,22 +107,22 @@ Application and Review Structure are generated in hooks `useGetApplicationStruct
 
 ### Application
 
-![Applicant LOQ Structure Changes](images/Applicant-LOQ-Structure-Changes.png)
+[[images/Applicant-LOQ-Structure-Changes.png|Applicant LOQ Structure Changes]]
 
 ### Review
 
-![Level-1-Review-Structure-Changes](images/Level-1-Review-Structure-Changes.png)
+[[images/Level-1-Review-Structure-Changes.png|Level-1-Review-Structure-Changes]]
 
 ## Components and Hooks
 
-This is described in Application and Review Flow documentation [Application And Review Flow](Spplication-And-Review-Flow)
+This is described in Application and Review Flow documentation [Application And Review Flow](Spplication-And-Review-Flow))
 
 # LOQ Workflow Diagram
 
-![LOQ Workflow](images/LOQ-Workflow.png)
+[[images/LOQ-Workflow.png|LOQ Workflow]]
 
 # Responses Workflow Diagram
 
 Note this diagram may be slightly outdated, but it is still indicative of implemented logic. It also goes beyond Review and LOQ topic
 
-![Responses Workflow](images/Responses-Workflow.png)
+[[images/Responses-Workflow.png|Responses Workflow]]
