@@ -168,7 +168,7 @@ _For displaying blocks of text in the application_
 
 #### `style: none` (default)
 
-![style:none](/imagessss/Element-Type-Specs-textInfo-none.png)
+![style:none](/internal/images/Element-Type-Specs-textInfo-none.png)
 
 ### `style: basic`
 
