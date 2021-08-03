@@ -15,6 +15,7 @@ _Ongoing authoritative reference of Template Question/Element types, including i
   - [File Upload](#file)
   - [List Builder](#list-builder)
   - [Search](#search)
+  - [Date Picker](#date-picker)
   - [Page Break](#page)
 
 <a name="element-fields"/>
@@ -46,7 +47,6 @@ These fields are common to all element types and have their own field in the `te
 
 **Note**: all parameter fields can also have a dynamic query object instead of a primitive. The [`evaluateExpression`](https://github.com/openmsupply/application-manager-server/wiki/Query-Syntax) function will return literal strings (or numbers, booleans) as is. The types described for the parameters below are the type that is expected to be _returned_ from a query expression.
 
-**Note**: parameters marked with \* can be defined as dynamic expressions -- these are specified in the `pluginConfig.json` file of each plugin.
 <a name="short-text"/>
 
 ### Short Text Input
@@ -58,8 +58,8 @@ _Free-form, single-line text input element_
 
 #### Input parameters (in the `parameters` JSON)
 
-- **label\***: `string` -- Text that shows in the HTML "label" attribute of the form element (Markdown string, with dynamic expression evaluation)
-- **description\***: `string` -- additional explanatory text (usually not required) [Optional]
+- **label**: `string` -- Text that shows in the HTML "label" attribute of the form element (Markdown string, with dynamic expression evaluation)
+- **description**: `string` -- additional explanatory text (usually not required) [Optional]
 - **placeholder**: `string`-- text to display before user input (HTML "placeholder" attribute) [Optional]
 - **maskedInput**: `boolean` -- if `true`, displays user input as masked (hidden) characters -- i.e. for passwords. [Optional]
 - **maxWidth**: `number` -- the maximum width (in pixels) for the text input box (defaults to fill the width of the container)
@@ -98,8 +98,8 @@ _Free-form, multi-line text input element_
 
 #### Input parameters (in the `parameters` JSON)
 
-- **label\***: `string` -- Text that shows in the HTML "label" attribute of the form element (Markdown string, with dynamic expression evaluation)
-- **description\***: `string` -- additional explanatory text (usually not required) [Optional]
+- **label**: `string` -- Text that shows in the HTML "label" attribute of the form element (Markdown string, with dynamic expression evaluation)
+- **description**: `string` -- additional explanatory text (usually not required) [Optional]
 - **placeholder**: `string`-- text to display before user input (HTML "placeholder" attribute) [Optional]
 - **lines**: `number` -- height of the TextArea input, in number of lines/rows (default: 5)
 - **maxLength**: `number` -- response must be no longer than this many characters. If the user tries to type more, the response will be truncated to the maximum length. (See Note in ShortText above for how to integrate `maxLength` with validation.)
@@ -158,10 +158,11 @@ _For displaying blocks of text in the application_
 
 #### Input parameters
 
-- **title\***: `string` -- Heading text to display [Optional]
-- **text\***: `string` -- body text to display
-- **style\***: `string` -- a range of present visual styles [Optional]. Options are: `none` (default), `basic`, `info`, `warning`, `success`, `positive`, `error`, `negative`  
+- **title**: `string` -- Heading text to display [Optional]
+- **text**: `string` -- body text to display
+- **style**: `string` -- a range of present visual styles [Optional]. Options are: `none` (default), `basic`, `info`, `warning`, `success`, `positive`, `error`, `negative`  
   (see screenshots below)
+- **newTabLinks**: `boolean` -- `true` forces any hyperlinks in the Markdown text to open in a new tab [Optional] (default: `true`)
 
 **Note**: `title` and `text` strings support basic [**Markdown**](https://en.wikipedia.org/wiki/Markdown) formatting
 
@@ -212,12 +213,12 @@ _For displaying images in applications_
 
 #### Input parameters
 
-- **label\***: `string` -- Label for image (above) [Optional]
-- **description\***: `string` -- Detailed text [Optional]
-- **url\***: `string` -- URL of the source image file
-- **size\***: `string` -- From SemanticUI "size" parameter, one of the following values: `mini`, `tiny`, `small`, `medium`, `large`, `big`, `huge`, `massive` (default `medium`)
-- **alignment\***: `string` -- one of `left`, `center`, `right` (default `left`)
-- **altText\***: `string` -- text for the HTML `alt` and `title` attributes (will show as tool-tip) [Optional]
+- **label**: `string` -- Label for image (above) [Optional]
+- **description**: `string` -- Detailed text [Optional]
+- **url**: `string` -- URL of the source image file
+- **size**: `string` -- From SemanticUI "size" parameter, one of the following values: `mini`, `tiny`, `small`, `medium`, `large`, `big`, `huge`, `massive` (default `medium`)
+- **alignment**: `string` -- one of `left`, `center`, `right` (default `left`)
+- **altText**: `string` -- text for the HTML `alt` and `title` attributes (will show as tool-tip) [Optional]
 
 ---
 
@@ -232,9 +233,9 @@ _Multi-choice question, with one allowed option, displayed as Drop-down list (Co
 
 #### Input parameters
 
-- **label\***: `string` -- as above
-- **description\***: `string` -- as above [Optional]
-- **options\***: `array[string | object]` -- array of options for the user to select from. If an array of **strings** is provided, these strings will be displayed to the user. However, if an array of **objects** is provided, you will also need to specify an `optionsDisplayProperty` (see below)
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
+- **options**: `array[string | object]` -- array of options for the user to select from. If an array of **strings** is provided, these strings will be displayed to the user. However, if an array of **objects** is provided, you will also need to specify an `optionsDisplayProperty` (see below)
 - **default**: `string`/`number` -- if not provided, defaults to index 0.
 - **search**: `boolean` (default: `false`) -- if `true`, the list of options can be searched and filtered by user
 - **optionsDisplayProperty**: If `options` (above) consists of an array of objects, this parameter specifies the field of each object to be displayed in the options list. For example, if `options` was a list of organisation objects (i.e. `{orgId, name, licenceNumber}`), you'd probably specify `name` as the `optionsDisplayProperty`. Note that even though one field is displayed to the user in the Dropdown list, the _entire_ selected object is saved as the selection. And if `optionsDisplayProperty` refers to a field that doesn't exist on the supplied object, the plugin will fail and show in error in the application.
@@ -264,9 +265,9 @@ _Multi-choice question, with one allowed selection, displayed as labelled radio 
 
 #### Input parameters
 
-- **label\***: `string` -- as above
-- **description\***: `string` -- as above [Optional]
-- **options\***: `array[string | object]` -- as above (in [Drop-down](#dropdown))
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
+- **options**: `array[string | object]` -- as above (in [Drop-down](#dropdown))
 - **default**: `string`/`number` -- the value initially selected before user input. If `number`, refers to the index of the options array. If not provided, no options will be pre-selected.
 - **optionsDisplayProperty**: -- as above (in Drop-down)
 - **layout**: `string` -- if "inline", displays radio buttons horizontally, rather than stacked vertically (default)
@@ -300,9 +301,9 @@ _One or more checkboxes, any number of which can be selected/toggled_
 
 #### Input parameters
 
-- **label\***: `string` -- as above
-- **description\***: `string` -- as above [Optional]
-- **checkboxes\***: `array[string | checkbox]` -- an array of labels, one per checkbox. For more complexity, an array of Checkbox objects can be provided, with the following properties:
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
+- **checkboxes**: `array[string | checkbox]` -- an array of labels, one per checkbox. For more complexity, an array of Checkbox objects can be provided, with the following properties:
 
 ```
 
@@ -347,8 +348,8 @@ _Interface for uploading documents or other files_
 
 #### Input parameters
 
-- **label\***: `string` -- as above
-- **description\***: `string` -- as above [Optional]
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
 - **fileCountLimit**: `number` -- maximum number of files allowed to upload for this question (default: 1)
 - **fileExtensions**: `array[string]` -- list of allowed file extensions (default: no restrictions). e.g. `["pdf", "doc", "txt", "jpg", "png"]`
 - **fileSizeLimit**: `number` -- maximum file size in KB (default: no limit)
@@ -387,8 +388,8 @@ _Allows user to build a list of items, such as an **Ingredients List**_
 
 #### Input parameters
 
-- **label\***: `string` -- as above
-- **description\***: `string` -- as above [Optional]
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
 - **createModalButtonText** `string` -- text to display on the button to launch the new item interface (modal) (default: "Add item")
 - **addButtonText** `string` -- text to display on the button to add a new item from the item editing modal (default: "Add")
 - **updateButtonText** `string` -- text to display on the button to update an existing item from the item editing modal (default: "Update")
@@ -503,6 +504,7 @@ Once selected, items are displayed in a "card" view:
   If not specified, a generic "default" display will be shown, using the first 1-2 properties on the result object.
 - **resultFormat**: `object` -- same as `displayFormat`, but used when specifying a format for the "result" display that is different to the selection card display. If not specified, `resultFormat` will just be the same as `displayFormat`.
   Note that for the "result" display, only the `title` and `description` fields are used (`subtitle` is not shown).
+- **textFormat** `string` -- a formatting substitution string like the above, to be generate the "text" value in the response. Note: currently the only place this text value is ever seen by the user is if it's used inside a listBuilder table (optional)
 
 #### Response type
 
@@ -514,6 +516,47 @@ Once selected, items are displayed in a "card" view:
 }
 
 ```
+
+---
+
+<a name="date-picker"/>
+
+### Date Picker
+
+- **type/code**: `datePicker`
+- **category**: `Question`
+
+_A date picker for entering standardised dates or date ranges_
+
+[[images/Element-Type-Specs-date-picker.png|Date picker]]
+
+Uses [React Semantic-UI Datepickers](https://www.npmjs.com/package/react-semantic-ui-datepickers)
+
+#### Input parameters
+
+- **label**: `string` -- as above
+- **description**: `string` -- as above [Optional]
+- **default**: `(ISO) string` -- a pre-selected date [Optional]
+- **allowRange**: `boolean` -- if `true`, input is expected to be a date _range_ (a start and end date). Default: `false` (i.e. can only enter single date)
+- **minDate**/**maxDate**: `(ISO) string` -- specifies how far into the future or past the selector can go
+- **minAge**/**maxAge**: `(ISO) string` -- same as above, but a number (in years) relative to the _current_ date. For example, if an applicant was required to be over 18 years old, you'd set `minAge` to `18`.
+- **locale**: `string` -- specifies the international "locale" code (e.g `'ja-JP'`) for displaying the calendar in local format. Default is `'en-US'`.
+- **displayFormat**: `string` -- how to present the date when written as text (e.g. in Summary view). Uses [Luxon](https://moment.github.io/luxon/#/formatting) shorthand -- options are: `short`, `med`, `medWeekday`, `full`, `huge`. Will format according to the international stanard specified in `locale`. Default: `short`
+- **entryFormat**: `string` -- date format to expect when user enters a date manually (rather then selecting from the picker) in [date-fns](https://date-fns.org/v1.29.0/docs/format) format. Default is `YYYY-MM-DD`
+- **firstDayOfWeek**: `string` -- self explanatory, default is "Sunday"
+
+#### Response type
+
+```
+{
+  text: <text format of date (range) as specified in "displayFormat">
+  date: {
+     start: <ISO YYYY-MM-DD date>
+     end?:  <ISO YYYY-MM-DD date>
+  }
+```
+
+Note, if response is a single date (i.e. not a range), only `start` will be specified.
 
 ---
 
