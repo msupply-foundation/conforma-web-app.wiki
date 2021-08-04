@@ -1,5 +1,7 @@
 # Internal Documentation for Front-end
 
+Boom!
+
 Please see [ReadMe](__README) for information about maintaining this documentation.
 
 ## Contents
