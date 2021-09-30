@@ -4,7 +4,12 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 
 ## Contents
 
+### Setup
+
 - [Setup](Setup)
+
+### Overview
+
 - [Overview of Navigation/URL structure](Overview-of-Navigation-&-URL-structure)
 - [Filters for Applications](Filters-for-Applications)
 - [Application and Review Flow](Application-and-Review-Flow)
@@ -12,6 +17,12 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 - [Level 1+ Reviews and Changes Requested](Level-1+-Reviews-and-Changes-Requested)
 - [Assignment Process](Assignment-Process)
 - [Actions on Applications](Actions-on-Applications)
+  List-Core-Actions
+
+### Admin
+
+- [Template Builder](Template-Builder)
+- [List of Core Actions](List-Core-Actions)
 
 ### Development
 
