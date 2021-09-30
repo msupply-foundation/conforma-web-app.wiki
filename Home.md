@@ -17,7 +17,6 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 - [Level 1+ Reviews and Changes Requested](Level-1+-Reviews-and-Changes-Requested)
 - [Assignment Process](Assignment-Process)
 - [Actions on Applications](Actions-on-Applications)
-  List-Core-Actions
 
 ### Admin
 
