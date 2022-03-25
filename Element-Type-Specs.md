@@ -338,12 +338,14 @@ To handle objects returned that don't have the required fields, you can use the 
     - \<checkbox `label`\>: \<`text`\/`textNegative` value\>  
 Note: this display option is only suitable if you have separately defined `label`, `text` and `textNegative` fields for each checkbox. 
 - **keyMap**: `object` -- if the input `checkboxes` property (above) has different property names that what is required (for example, if pulling from an API), then this `keyMap` parameter can be used to re-map the input property names to the requried property names. For example, if your input "checkbox" data contained an array of objects of the type `{ name: "Nicole", active: true}`, you would provide a `keyMap` object like this:
+
 ```
 {
   label: "name",
   selected: "active"
 }
 ```
+
 This tells the element to look at the "name" field for the `label`, and the "active" field for the `selected` status. Note that all the "checkbox" fields can be re-mapped, but it is only required that you provide the ones that are different.
 
 #### Response type
