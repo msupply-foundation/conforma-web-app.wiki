@@ -27,4 +27,4 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 
 - [Workflow](Development-Workflow)
 - [Sections Structure](Sections-Structure)
-- [Back-end Docs](https://github.com/openmsupply/application-manager-server/wiki)
+- [Back-end Docs](https://github.com/openmsupply/conforma-server/wiki)
