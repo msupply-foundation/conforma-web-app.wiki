@@ -22,6 +22,7 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 
 - [Template Builder](Template-Builder)
 - [List of Core Actions](List-Core-Actions)
+- [Localisation](Localisation)
 
 ### Development
 
