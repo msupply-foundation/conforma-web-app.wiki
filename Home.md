@@ -3,11 +3,6 @@
 Please see [ReadMe](__README) for information about maintaining this documentation.
 
 ## Contents
-
-### Setup
-
-- [Setup](Setup)
-
 ### Overview
 
 - [Overview of Navigation/URL structure](Overview-of-Navigation-&-URL-structure)
@@ -18,14 +13,18 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 - [Assignment Process](Assignment-Process)
 - [Actions on Applications](Actions-on-Applications)
 
-### Admin
+### Administration
 
 - [Template Builder](Template-Builder)
 - [List of Core Actions](List-Core-Actions)
+- [List of Element Types](Element-Type-Specs)
 - [Localisation](Localisation)
 
 ### Development
 
+- [Setup](Setup)
 - [Workflow](Development-Workflow)
 - [Sections Structure](Sections-Structure)
+- [Toast Notifications](Toast-Notifications)
+- [Styles-Guide](Styles-Guide)
 - [Back-end Docs](https://github.com/openmsupply/conforma-server/wiki)

@@ -1,7 +1,3 @@
-# Application and Review Flow
-
-TODO add written description
-
 ## Overall Diagram
 
 [[images/Application-and-Review-Workflow.png|Application and Review Workflow.png]]
