@@ -3,7 +3,7 @@
 Lookup tables contain data which may be referenced by application forms. 
 
 ### To view the list of lookup tables: 
-To find the menu (visible only to Admin users) Go to: Configurations > Lookup Tables
+To find the menu (visible only to Admin users), go to: Configurations > Lookup Tables
 
 ### To view the contents of a lookup table: 
 1. Click on the eye icon for the lookup table you wish to view. 
