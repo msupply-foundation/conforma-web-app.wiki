@@ -16,7 +16,7 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 ### Administration
 
 - [Template Builder](Template-Builder)
-- [List of Core Actions](List-Core-Actions)
+- [List of Core Actions](https://github.com/openmsupply/conforma-server/wiki/List-of-Action-plugins#core-actions)
 - [List of Element Types](Element-Type-Specs)
 - [Localisation](Localisation)
 - [Lookup Tables](Lookup-Tables)
