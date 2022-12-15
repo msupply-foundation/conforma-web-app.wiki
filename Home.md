@@ -19,6 +19,7 @@ Please see [ReadMe](__README) for information about maintaining this documentati
 - [List of Core Actions](List-Core-Actions)
 - [List of Element Types](Element-Type-Specs)
 - [Localisation](Localisation)
+- [Lookup Tables](Lookup-Tables)
 
 ### Development
 
