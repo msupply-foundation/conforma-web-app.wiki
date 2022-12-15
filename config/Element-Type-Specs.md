@@ -182,35 +182,35 @@ _For displaying blocks of text in the application_
 
 #### `style: none` (default)
 
-[[../images/Element-Type-Specs-textInfo-none.png|style:none]]
+[[/images/Element-Type-Specs-textInfo-none.png|style:none]]
 
 #### `style: basic`
 
-[[../images/Element-Type-Specs-textInfo-basic.png|style:basic]]
+[[/images/Element-Type-Specs-textInfo-basic.png|style:basic]]
 
 #### `style: info`
 
-[[../images/Element-Type-Specs-textInfo-info.png|style:info]]
+[[/images/Element-Type-Specs-textInfo-info.png|style:info]]
 
 #### `style: warning`
 
-[[../images/Element-Type-Specs-textInfo-warning.png|style:warning]]
+[[/images/Element-Type-Specs-textInfo-warning.png|style:warning]]
 
 #### `style: success`
 
-[[../images/Element-Type-Specs-textInfo-success.png|style:success]]
+[[/images/Element-Type-Specs-textInfo-success.png|style:success]]
 
 #### `style: positive`
 
-[[../images/Element-Type-Specs-textInfo-positive.png|style:positive]]
+[[/images/Element-Type-Specs-textInfo-positive.png|style:positive]]
 
 #### `style: error`
 
-[[../images/Element-Type-Specs-textInfo-error.png|style:error]]
+[[/images/Element-Type-Specs-textInfo-error.png|style:error]]
 
 #### `style: negative`
 
-[[../images/Element-Type-Specs-textInfo-negative.png|style:negative]]
+[[/images/Element-Type-Specs-textInfo-negative.png|style:negative]]
 
 ---
 
