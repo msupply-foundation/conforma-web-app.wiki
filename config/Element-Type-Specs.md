@@ -536,11 +536,11 @@ _Live "search-as-you-type" lookups for user to find and select items_
 
 Search results show in pop-up below the search box:
 
-[[/images/Element-Type-Specs-search-results.png|Search Results]]
+[[images/Element-Type-Specs-search-results.png|Search Results]]
 
 Once selected, items are displayed in a "card" view:
 
-[[/images/Element-Type-Specs-search-selected.png|Search Selected]]
+[[images/Element-Type-Specs-search-selected.png|Search Selected]]
 
 #### Input parameters
 
@@ -596,7 +596,7 @@ Once selected, items are displayed in a "card" view:
 
 _A date picker for entering standardised dates or date ranges_
 
-[[/images/Element-Type-Specs-date-picker.png|Date picker]]
+[[images/Element-Type-Specs-date-picker.png|Date picker]]
 
 Uses [React Semantic-UI Datepickers](https://www.npmjs.com/package/react-semantic-ui-datepickers)
 
