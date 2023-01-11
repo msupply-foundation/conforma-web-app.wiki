@@ -470,13 +470,13 @@ _Allows user to build a list of items, such as an **Ingredients List**_
 
   - **inline** view:
 
-    [[/images/Element-Type-Specs-listBuilder-inline-view.png|Inline View]]
+    [[images/Element-Type-Specs-listBuilder-inline-view.png|Inline View]]
 
     The input form is displayed inline (i.e. no modal), and can be collapsed/opened for each item
 
   - **list** view:
 
-    [[/images/Element-Type-Specs-listBuilder-list-view.png|List View]]
+    [[images/Element-Type-Specs-listBuilder-list-view.png|List View]]
 
     A simple view, best for when each item only has one field
 
