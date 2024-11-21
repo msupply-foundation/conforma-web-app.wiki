@@ -538,7 +538,7 @@ _Allows user to build a list of items, such as an **Ingredients List**_
 
   If a `displayFormat` parameter is not specified, the card view will just show a simplified list of fields representing `title: value` for each input.
 - **textFormat** `string` -- (optional) a formatting substitution string like the above, to be generate the "text" value in the response. This substitution string is *per item* and will generate a single string broken up by line breaks for each item. For example, if you have a list (of items with the above fields), you could define a `textFormat` like so:  
-  `${LB4.value.text} mg`  
+  `${LB4} mg`  
   And the output text string (with a 3-item list) would be something like:  
   `"12 mg\n65 mg\n10mg"`
   
@@ -556,7 +556,7 @@ _Allows user to build a list of items, such as an **Ingredients List**_
       {
         "operator": "objectProperties",
         "children": [
-          "item.LB4.value.text",
+          "item.LB4",
           null
         ]
       }
@@ -655,6 +655,7 @@ Once selected, items are displayed in a "card" view:
 - **inputPattern**: `string (regex)` -- if specified, the user search input must conform to this Regex pattern. For example `^[0-9]{9}[A-Z]{2}[0-9]{3}$` would require user to enter 9 digits followed by 2 uppercase letters, then 3 more digits. If the user deviates from this, an error message will be displayed.
 - **inputExample**: `string` -- one problem with the above `inputPattern` is that we need to make sure that we don't show an input error while the user is in the process of entering text, even though their partial input (probably) won't yet comply with the required pattern. As a workaround for this, we supply an `inputExample` here, which is a valid example that matches the pattern. For the above example pattern, a valid value could be `"123456789XY666"`. The element then internally uses a combination of the user input and this example to validate against the regex pattern.
 - **inputErrorMessage**: `string` -- if user input doesn't match the specified `inputPattern` this message will displayed as the error. If not provided, we use a generic default ("Invalid input pattern").
+- **searchErrorMap**: `object` -- when searching, the server may return an Error with a range of different possible messages. You can translate these errors into more user-friendly messages by providing a key-value map from the server error message to what you want displayed. Note that the error key only has to match the *start* of the message, e.g. if you have the entry `"External API error": "The external server failed to respond"`, and the server responds with `"External API error: 404 error"`, then this entry will still match. (When no match is found, the original error string is displayed unmodified)
 
 #### Response type
 
